@@ -1,0 +1,23 @@
+/* for both index.html and index2.html */
+body{
+    background-color: aqua;
+   
+}
+h1{
+    color: rgb(16, 67, 223);
+}
+div1{
+
+    padding: 70px;
+    display: inline-block;
+    background-color: bisque;
+    border: 4px solid black;
+    margin: 70px;
+}
+div2{
+     padding: 50px;
+    display: inline-block;
+    background-color: rgb(238, 255, 196);
+    border: 4px solid black;
+    margin: 40px;
+}
